@@ -1,0 +1,8 @@
+# Brecciastudio website: static pages from /public, served by a Worker (no server code).
+name = "brecciastudio"
+compatibility_date = "2025-09-01"
+
+[assets]
+directory = "./public"
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"
