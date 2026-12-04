@@ -89,3 +89,7 @@ footer a { color: var(--mute); margin-right: 18px; }
   section { padding: 64px 0; }
 }
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } html { scroll-behavior: auto; } }
+
+.banner { width: 100%; max-height: 520px; overflow: hidden; border-bottom: 1px solid var(--line); }
+.banner img { display: block; width: 100%; aspect-ratio: 10 / 3; object-fit: cover; }
+.trailer { display: block; width: 100%; margin-top: 28px; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; border: 1px solid var(--line); }
