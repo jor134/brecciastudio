@@ -93,3 +93,9 @@ footer a { color: var(--mute); margin-right: 18px; }
 .banner { width: 100%; max-height: 520px; overflow: hidden; border-bottom: 1px solid var(--line); }
 .banner img { display: block; width: 100%; aspect-ratio: 10 / 3; object-fit: cover; }
 .trailer { display: block; width: 100%; margin-top: 28px; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; border: 1px solid var(--line); }
+
+/* news */
+.news { border-left: 3px solid var(--pit); padding: 4px 0 4px 22px; max-width: 760px; }
+.news .when { font: 600 13px/1 var(--cond); letter-spacing: .16em; text-transform: uppercase; color: var(--mute); margin: 0 0 10px; }
+.news h3 { margin: 0 0 10px; }
+.news .btns { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
