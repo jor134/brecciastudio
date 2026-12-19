@@ -1,7 +1,7 @@
 /* Brecciastudio: dark and cinematic. One studio accent (warm white), each game brings its own colour. */
 :root {
   --bg: #0a0c0e; --bg2: #111418; --line: #22282d; --ink: #ecebe6; --mute: #8f9aa1;
-  --ych: #39e27a; --pit: #d2342b; --max: 1180px;
+  --ych: #39e27a; --pit: #d2342b; --db: #ff9a3c; --max: 1180px;
   --cond: "Barlow Condensed", "Oswald", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -43,7 +43,7 @@ h3 { font: 700 26px/1.1 var(--cond); text-transform: uppercase; letter-spacing: 
 .card .body { padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .card p { margin: 0; color: #c2c6c4; font-size: 16px; }
 .tag { display: inline-block; font: 600 13px/1 var(--cond); letter-spacing: .16em; text-transform: uppercase; padding: 7px 10px; border-radius: 999px; border: 1px solid currentColor; align-self: flex-start; }
-.ych { color: var(--ych); } .pit { color: var(--pit); }
+.ych { color: var(--ych); } .pit { color: var(--pit); } .db { color: var(--db); }
 .more { margin-top: auto; padding-top: 8px; font: 600 15px/1 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); }
 
 /* Pitside art: drawn, not photographed */
@@ -61,7 +61,7 @@ h3 { font: 700 26px/1.1 var(--cond); text-transform: uppercase; letter-spacing: 
 .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px; border-radius: 10px; font: 700 16px/1 var(--cond); letter-spacing: .12em; text-transform: uppercase; text-decoration: none; border: 1px solid var(--line); background: var(--bg2); }
 .btn.go { border: 0; color: #08110b; }
-.btn.go.ych { background: var(--ych); } .btn.go.pit { background: var(--pit); color: #fff; }
+.btn.go.ych { background: var(--ych); } .btn.go.pit { background: var(--pit); color: #fff; } .btn.go.db { background: var(--db); color: #140a02; cursor: default; }
 .btn.off { opacity: .7; cursor: default; }
 .feats { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px 36px; }
 .feat h3 { font-size: 22px; }
